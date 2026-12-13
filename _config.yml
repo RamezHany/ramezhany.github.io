@@ -1,0 +1,18 @@
+title: "Ramez Hany"
+description: "Ramez Hany is a full-stack developer at Syncode building production platforms — legal, enrollment, commerce and carrier-grade OTP — with a security-first, verified-live standard."
+tagline: "Full-stack developer · production systems, verified live"
+url: "https://ramezhany.github.io"
+baseurl: ""
+lang: "en-US"
+locale: "en_US"
+author:
+  name: "Ramez Hany"
+  url: "https://ramezhany.github.io/"
+social:
+  name: "Ramez Hany"
+  links:
+    - "https://github.com/RamezHany"
+    - "https://www.linkedin.com/in/rramez-hany"
+    - "https://ramez-hany.com"
+twitter:
+  card: summary_large_image
