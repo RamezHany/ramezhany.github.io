@@ -1,0 +1,14 @@
+---
+layout: default
+title: "FAQ"
+description: "Frequently asked questions about Ramez Hany, his work, stack and open-source projects."
+faq: true
+---
+<h2>Frequently asked questions</h2>
+
+{% for item in site.data.faq %}
+<h3>{{ item.question }}</h3>
+<p>{{ item.answer }}</p>
+{% endfor %}
+
+<p><a href="https://ramezhany.github.io/">Back to the Ramez Hany profile</a></p>
