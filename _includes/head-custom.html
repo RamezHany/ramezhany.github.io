@@ -1,8 +1,39 @@
 {% comment %}
-Structured data that the theme's default head does not generate. Kept in an
-include (not in the synced README.md) so the profile sync cannot overwrite it.
-All URLs are absolute on https://ramezhany.github.io/.
+Site-specific head content. Kept in an include (not in the synced README.md)
+so the profile sync cannot overwrite it. All URLs are absolute on
+https://ramezhany.github.io/.
 {% endcomment %}
+
+<link rel="icon" type="image/x-icon" href="https://ramezhany.github.io/favicon.ico">
+<meta property="og:image" content="https://ramezhany.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ramez Hany — Full-Stack Developer">
+<meta name="twitter:image" content="https://ramezhany.github.io/og-image.png">
+<meta name="twitter:image:alt" content="Ramez Hany — Full-Stack Developer">
+
+<style>
+  /* Reserve space so images cannot shift layout while loading (CLS). */
+  img[src$="banner.svg"] { width: 100%; aspect-ratio: 1600 / 480; height: auto; }
+  img[src$="photo.svg"] { aspect-ratio: 1; }
+  img[src$="stats.svg"] { aspect-ratio: 495 / 195; }
+  img[src$="langs.svg"] { aspect-ratio: 495 / 185; }
+  img[src*="github-readme-streak-stats"] { aspect-ratio: 495 / 195; }
+  img[src*="badge/LinkedIn"] { aspect-ratio: 203.75 / 28; }
+  img[src*="badge/Website"] { aspect-ratio: 241.25 / 28; }
+  img[src*="badge/Sponsor"] { aspect-ratio: 240.25 / 28; }
+</style>
+<script>
+  // The README is synced from the profile repo, so below-the-fold image
+  // attributes and the one informal alt text are applied here instead.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('img[src$="stats.svg"], img[src$="langs.svg"], img[src*="github-readme-streak-stats"]')
+      .forEach(function (img) { img.loading = 'lazy'; });
+    document.querySelectorAll('img[alt="Ramez\'s GitHub stats"]')
+      .forEach(function (img) { img.alt = 'Ramez Hany — GitHub stats'; });
+  });
+</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
