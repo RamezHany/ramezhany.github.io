@@ -1,0 +1,69 @@
+{% comment %}
+Structured data that the theme's default head does not generate. Kept in an
+include (not in the synced README.md) so the profile sync cannot overwrite it.
+All URLs are absolute on https://ramezhany.github.io/.
+{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ramezhany.github.io/#person",
+      "name": "Ramez Hany",
+      "url": "https://ramezhany.github.io/",
+      "sameAs": [
+        "https://github.com/RamezHany",
+        "https://www.linkedin.com/in/rramez-hany",
+        "https://ramez-hany.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ramezhany.github.io/#website",
+      "name": "Ramez Hany",
+      "url": "https://ramezhany.github.io/",
+      "description": "Ramez Hany — full-stack developer at Syncode building production platforms, verified live.",
+      "author": { "@id": "https://ramezhany.github.io/#person" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://ramezhany.github.io/#rmd",
+      "name": "RMD — Markdown Editor and Viewer",
+      "description": "A cross-platform Markdown editor and viewer with a GitHub-faithful preview and a built-in offline mini-model that helps design READMEs.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      },
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "codeRepository": "https://github.com/RamezHany/RMD",
+      "downloadUrl": "https://github.com/RamezHany/RMD/releases"
+    }
+  ]
+}
+</script>
+{% if page.faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://ramezhany.github.io/faq.html#faq",
+  "mainEntity": [
+    {% for item in site.data.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.question | jsonify }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.answer | jsonify }}
+      }
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>
+{% endif %}
