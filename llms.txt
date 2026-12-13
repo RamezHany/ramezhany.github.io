@@ -1,0 +1,24 @@
+# Ramez Hany
+
+> Ramez Hany is a full-stack developer at Syncode who builds production systems that businesses actually run on: a legal ecosystem platform, a governance consultancy's enrollment and payments system, a B2B exporter's sales pipeline, and a carrier-grade one-time-password service built with Vodafone Egypt. His standard is that nothing is done until it is verified live, with a full security pass before handover.
+
+## Key facts
+
+- Name: Ramez Hany
+- Role: Full-Stack Developer
+- Company: Syncode (https://syn-code.com)
+- Location: Egypt
+- Stack: Next.js, Payload CMS, React, Node.js
+- Clients and platforms: LAWSUIT, IGCC, BerryNova, Syncode OTP
+- Recognition: 5,900+ contributions in 2026; 9,000+ followers on LinkedIn
+- Education and training: Mathematics and Psychology at Alexandria University; NTI MEAN Stack web developer accelerator
+- Open source: MikroTik CHR Containerized, RMD, payload-cms-skills, AI Local Bench; contributor to Dokploy
+- Canonical site: https://ramezhany.github.io/
+
+## Links
+
+- [Canonical site](https://ramezhany.github.io/)
+- [Portfolio](https://ramez-hany.com)
+- [GitHub](https://github.com/RamezHany)
+- [LinkedIn](https://www.linkedin.com/in/rramez-hany)
+- [Full profile / README](https://github.com/RamezHany/ramezhany.github.io#readme)
